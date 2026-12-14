@@ -86,4 +86,3 @@ side-panel-hide-while-searching = 検索中は非表示
 experimental = 試験的
 focused-menu = フォーカスされたメニュー
 focused-menu-description = キーボードショートカットで開いた場合も含め、メニューを開いてすぐに入力できます。メニューはボタンの横ではなく画面の隅に、ぼかしなしで開きます。試験的な機能のため、一部が正しく動作しない場合があります。
-keyboard-shortcut-needs-focused-menu = キーボードショートカットでメニューを開くには、「試験的」でフォーカスされたメニューをオンにしてください。

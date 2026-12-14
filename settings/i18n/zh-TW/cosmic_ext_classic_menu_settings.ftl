@@ -86,4 +86,3 @@ side-panel-hide-while-searching = 搜尋時隱藏
 experimental = 實驗性
 focused-menu = 聚焦選單
 focused-menu-description = 選單開啟後即可直接輸入，使用鍵盤快速鍵開啟時也是如此。選單會在螢幕角落而非按鈕旁開啟，且沒有模糊效果。此功能為實驗性，可能導致某些功能異常。
-keyboard-shortcut-needs-focused-menu = 若要使用鍵盤快速鍵開啟選單，請在「實驗性」中開啟聚焦選單。

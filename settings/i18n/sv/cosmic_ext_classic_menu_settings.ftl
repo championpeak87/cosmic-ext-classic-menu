@@ -87,4 +87,3 @@ side-panel-hide-while-searching = Dölj vid sökning
 experimental = Experimentellt
 focused-menu = Fokuserad meny
 focused-menu-description = Låter dig skriva i menyn så fort den öppnas, även när den öppnas med kortkommandot. Menyn öppnas då i ett hörn av skärmen i stället för vid knappen, och utan oskärpa. Detta är experimentellt och kan förstöra vissa saker.
-keyboard-shortcut-needs-focused-menu = Slå på fokuserad meny under Experimentellt för att öppna menyn med ett kortkommando.

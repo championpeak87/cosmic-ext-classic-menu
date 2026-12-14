@@ -86,4 +86,3 @@ side-panel-hide-while-searching = Arama sırasında gizle
 experimental = Deneysel
 focused-menu = Odaklı menü
 focused-menu-description = Menü açılır açılmaz, klavye kısayoluyla açıldığında da, menüye yazabilmenizi sağlar. Menü bu durumda düğmenin yanında değil ekranın bir köşesinde ve bulanıklık olmadan açılır. Bu özellik deneyseldir ve bazı şeyleri bozabilir.
-keyboard-shortcut-needs-focused-menu = Menüyü klavye kısayoluyla açmak için Deneysel bölümünde odaklı menüyü açın.

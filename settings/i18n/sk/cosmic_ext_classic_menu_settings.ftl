@@ -86,4 +86,3 @@ side-panel-hide-while-searching = Skryť počas vyhľadávania
 experimental = Experimentálne
 focused-menu = Zameraná ponuka
 focused-menu-description = Do ponuky môžete písať hneď po jej otvorení, aj keď ju otvoríte klávesovou skratkou. Ponuka sa potom otvára v rohu obrazovky namiesto pri tlačidle a bez rozmazania. Je to experimentálne a niektoré veci nemusia fungovať.
-keyboard-shortcut-needs-focused-menu = Ak chcete ponuku otvárať klávesovou skratkou, zapnite zameranú ponuku v časti Experimentálne.

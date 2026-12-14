@@ -86,4 +86,3 @@ side-panel-hide-while-searching = Nascondi durante la ricerca
 experimental = Sperimentale
 focused-menu = Menu con focus
 focused-menu-description = Permette di scrivere nel menu appena si apre, anche quando viene aperto con la scorciatoia da tastiera. Il menu si apre quindi in un angolo dello schermo invece che accanto al pulsante, e senza sfocatura. È sperimentale e potrebbe causare problemi.
-keyboard-shortcut-needs-focused-menu = Attiva il menu con focus in Sperimentale per aprire il menu con una scorciatoia da tastiera.

@@ -86,4 +86,3 @@ side-panel-hide-while-searching = Beim Suchen ausblenden
 experimental = Experimentell
 focused-menu = Fokussiertes Menü
 focused-menu-description = Sie können im Menü tippen, sobald es sich öffnet, auch wenn es per Tastenkürzel geöffnet wird. Das Menü öffnet sich dann in einer Bildschirmecke statt an der Schaltfläche und ohne Unschärfe. Dies ist experimentell und kann einiges beeinträchtigen.
-keyboard-shortcut-needs-focused-menu = Aktivieren Sie unter Experimentell das fokussierte Menü, um das Menü per Tastenkürzel zu öffnen.

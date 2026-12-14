@@ -86,4 +86,3 @@ side-panel-hide-while-searching = 搜索时隐藏
 experimental = 实验性
 focused-menu = 聚焦菜单
 focused-menu-description = 菜单打开后即可直接输入，使用键盘快捷键打开时也是如此。菜单将在屏幕角落而不是按钮旁打开，并且没有模糊效果。此功能为实验性，可能导致某些功能异常。
-keyboard-shortcut-needs-focused-menu = 要使用键盘快捷键打开菜单，请在“实验性”中开启聚焦菜单。

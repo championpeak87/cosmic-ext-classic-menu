@@ -86,4 +86,3 @@ side-panel-hide-while-searching = Ukryj podczas wyszukiwania
 experimental = Eksperymentalne
 focused-menu = Aktywne menu
 focused-menu-description = Pozwala pisać w menu od razu po jego otwarciu, także po otwarciu skrótem klawiszowym. Menu otwiera się wtedy w rogu ekranu zamiast przy przycisku i bez rozmycia. To funkcja eksperymentalna i może coś zepsuć.
-keyboard-shortcut-needs-focused-menu = Włącz aktywne menu w sekcji Eksperymentalne, aby otwierać menu skrótem klawiszowym.

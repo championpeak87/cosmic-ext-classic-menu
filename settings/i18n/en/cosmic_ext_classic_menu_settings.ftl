@@ -84,5 +84,4 @@ keyboard-shortcut-taken = These keys are already used by another shortcut
 side-panel-hide-while-searching = Hide while searching
 experimental = Experimental
 focused-menu = Focused menu
-focused-menu-description = Lets you type in the menu as soon as it opens, also when opened with the keyboard shortcut. The menu then opens in a corner of the screen rather than at the button, and without blur. This is experimental and may break some things.
-keyboard-shortcut-needs-focused-menu = Turn on the focused menu under Experimental to open the menu with a keyboard shortcut.
+focused-menu-description = Opens the menu the way the keyboard shortcut does also when clicking the button: in a corner of the screen rather than at the button, and without blur. Turn it on if you cannot type in the menu right after clicking the button. This is experimental and may break some things.

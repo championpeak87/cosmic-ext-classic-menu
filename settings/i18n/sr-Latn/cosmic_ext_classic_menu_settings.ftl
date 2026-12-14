@@ -86,4 +86,3 @@ side-panel-hide-while-searching = Sakrij tokom pretrage
 experimental = Eksperimentalno
 focused-menu = Fokusirani meni
 focused-menu-description = Omogućava kucanje u meniju čim se otvori, i kada se otvori prečicom na tastaturi. Meni se tada otvara u uglu ekrana umesto kod dugmeta, i bez zamućenja. Ovo je eksperimentalno i može nešto da pokvari.
-keyboard-shortcut-needs-focused-menu = Uključite fokusirani meni u odeljku Eksperimentalno da biste meni otvarali prečicom na tastaturi.

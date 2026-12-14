@@ -60,9 +60,10 @@ pub struct AppletConfig {
     /// Whether the pane next to the app list hides while searching, leaving
     /// the room to the results.
     pub hide_side_panel_while_searching: bool,
-    /// Whether the menu opens as a layer surface, taking the keyboard at
-    /// once also when opened by the shortcut, rather than as a popup, which
-    /// opens at the button and is frosted, see `crate::menu_surface`.
+    /// Whether the menu opens as a layer surface also when the button is
+    /// clicked, rather than as a popup, which opens at the button and is
+    /// frosted, see `crate::menu_surface`. The keyboard shortcut always opens
+    /// a layer surface, as only it takes the keyboard at once then.
     /// Experimental, as layer surfaces of applets are not fully supported by
     /// cosmic-panel.
     pub focused_menu: bool,

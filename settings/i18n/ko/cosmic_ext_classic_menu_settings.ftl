@@ -86,4 +86,3 @@ side-panel-hide-while-searching = 검색 중에는 숨기기
 experimental = 실험적
 focused-menu = 포커스된 메뉴
 focused-menu-description = 키보드 단축키로 열 때를 포함해 메뉴가 열리자마자 입력할 수 있습니다. 메뉴는 버튼 옆이 아닌 화면 모서리에 흐림 효과 없이 열립니다. 실험적인 기능이므로 일부 기능이 제대로 작동하지 않을 수 있습니다.
-keyboard-shortcut-needs-focused-menu = 키보드 단축키로 메뉴를 열려면 실험적 항목에서 포커스된 메뉴를 켜세요.

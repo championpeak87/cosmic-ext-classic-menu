@@ -86,4 +86,3 @@ side-panel-hide-while-searching = Elrejtés keresés közben
 experimental = Kísérleti
 focused-menu = Fókuszált menü
 focused-menu-description = A menü megnyitása után azonnal gépelhet benne, akkor is, ha billentyűparanccsal nyitja meg. A menü ilyenkor a képernyő egyik sarkában nyílik meg a gomb helyett, elmosás nélkül. Ez kísérleti funkció, és egyes dolgok elromolhatnak.
-keyboard-shortcut-needs-focused-menu = Kapcsolja be a fókuszált menüt a Kísérleti részben, hogy billentyűparanccsal nyithassa meg a menüt.

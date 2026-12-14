@@ -197,6 +197,7 @@ pub enum Message {
     ApplicationsLoaded(Vec<Arc<ApplicationEntry>>, Vec<ApplicationCategory>),
     MoveSelection(crate::logic::selection::SelectionStep),
     LaunchSelectedApplication,
+    /// The keyboard shortcut, run through D-Bus, toggled the menu.
     SuperKeyPressed,
     /// The empty part of the menu's surface was clicked.
     CloseMenu,
@@ -378,7 +379,7 @@ impl Application for Applet {
     /// background thread managed by the application's executor.
     fn update(&mut self, message: Self::Message) -> Task<Self::Message> {
         match message {
-            Message::TogglePopup(popup_type) => self.toggle_popup(popup_type),
+            Message::TogglePopup(popup_type) => self.toggle_popup(popup_type, false),
             Message::PopupClosed(id) => self.close_popup(id),
             Message::SearchFieldInput(input) => self.update_search_field(input),
             Message::SearchCleared => self.clear_search(),
@@ -462,7 +463,7 @@ impl Application for Applet {
                 self.launcher_request(launcher::Request::Activate(id));
                 Task::none()
             }
-            Message::SuperKeyPressed => self.toggle_popup(PopupType::MainMenu),
+            Message::SuperKeyPressed => self.toggle_popup(PopupType::MainMenu, true),
             Message::CloseMenu => {
                 if let Some(p) = self.popup.take() {
                     return self.destroy_surface(p);
@@ -752,20 +753,29 @@ impl Applet {
         }
     }
 
-    /// Whether the menu opens as a layer surface: when the user chose so, and
-    /// a panel hosts the applet, see [`crate::menu_surface::hosted_by_panel`].
-    fn menu_opens_as_layer_surface(&self) -> bool {
-        self.config.focused_menu && crate::menu_surface::hosted_by_panel()
+    /// Whether the menu opens as a layer surface: when the keyboard shortcut
+    /// opens it, or the user chose so, and a panel hosts the applet, see
+    /// [`crate::menu_surface::hosted_by_panel`].
+    ///
+    /// The shortcut reaches the applet over D-Bus, with no input event whose
+    /// serial a popup could grab the keyboard with, so only a layer surface
+    /// can be typed in at once. Clicking the button opens the popup, which
+    /// takes the keyboard with the click's serial, at the button and frosted.
+    fn menu_opens_as_layer_surface(&self, from_shortcut: bool) -> bool {
+        (from_shortcut || self.config.focused_menu) && crate::menu_surface::hosted_by_panel()
     }
 
-    fn toggle_popup(&mut self, popup_type: PopupType) -> Task<Message> {
+    /// Opens the popup of `popup_type`, or closes the open one.
+    /// `from_shortcut` tells whether the keyboard shortcut toggled it, rather
+    /// than a click.
+    fn toggle_popup(&mut self, popup_type: PopupType, from_shortcut: bool) -> Task<Message> {
         if let Some(p) = self.popup.take() {
             return self.destroy_surface(p);
         }
         // Decided on opening, so that changing the setting meanwhile does
         // not leave the open menu closed as the wrong kind of surface.
         if popup_type == PopupType::MainMenu {
-            self.menu_is_layer_surface = self.menu_opens_as_layer_surface();
+            self.menu_is_layer_surface = self.menu_opens_as_layer_surface(from_shortcut);
         }
 
         // Clicking the applet's button takes the keyboard from the open menu,

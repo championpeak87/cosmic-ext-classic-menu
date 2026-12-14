@@ -180,6 +180,8 @@ nix-build -E 'with import <nixpkgs> { }; callPackage ./package.nix { }'
 
 In the settings app, under **Keyboard shortcut**, either turn on the Super key or press **Not set** and then the keys you want. It is saved with your COSMIC shortcuts, and using the Super key replaces the Launcher until you turn it off again.
 
+The menu opened by the shortcut takes the keyboard at once, so you can start typing to search right away. For that it opens as a layer surface, in a corner of the screen and without blur, rather than as the popup at the button that a click opens.
+
 To set it up by hand, `--toggle` opens the menu of the running applet, or closes it if it is open. Add a custom shortcut in COSMIC Settings running:
 
 ```bash

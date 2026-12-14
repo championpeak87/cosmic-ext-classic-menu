@@ -383,11 +383,6 @@ impl cosmic::Application for AppModel {
             Message::FocusedMenuToggled(focused) => {
                 self.config.focused_menu = focused;
                 self.save_config();
-                // Without it, the menu opened by the shortcut could not be
-                // typed in, so the shortcut goes with it.
-                if !focused && self.menu_shortcut.is_some() {
-                    self.set_menu_shortcut(None);
-                }
                 Task::none()
             }
             Message::HideSidePanelWhileSearchingToggled(hide) => {
@@ -990,18 +985,16 @@ impl AppModel {
                 .as_ref()
                 .map_or_else(|| fl!("keyboard-shortcut-none"), ToString::to_string)
         };
-        // Only the focused menu can be typed in when opened by the shortcut.
-        let enabled = self.config.focused_menu;
         let keys = button::standard(label)
             .class(if self.capturing_shortcut {
                 cosmic::theme::Button::Suggested
             } else {
                 cosmic::theme::Button::Standard
             })
-            .on_press_maybe(enabled.then_some(Message::ShortcutCaptureToggled));
+            .on_press(Message::ShortcutCaptureToggled);
         let clear = self.menu_shortcut.is_some().then(|| {
             button::icon(icon::from_name("edit-clear-symbolic"))
-                .on_press_maybe(enabled.then_some(Message::ShortcutCleared))
+                .on_press(Message::ShortcutCleared)
         });
         let keys = cosmic::iced::widget::row![keys]
             .push_maybe(clear)
@@ -1019,11 +1012,8 @@ impl AppModel {
             .add(Self::setting_item(
                 fl!("keyboard-shortcut-super"),
                 cosmic::widget::toggler(is_super)
-                    .on_toggle_maybe(enabled.then_some(Message::ShortcutSuperToggled)),
+                    .on_toggle(Message::ShortcutSuperToggled),
             ))
-            .add_maybe((!enabled).then(|| -> Element<'_, Message> {
-                text::caption(fl!("keyboard-shortcut-needs-focused-menu")).into()
-            }))
             .add_maybe(self.shortcut_taken.then(|| -> Element<'_, Message> {
                 text::caption(fl!("keyboard-shortcut-taken")).into()
             }))

@@ -86,4 +86,3 @@ side-panel-hide-while-searching = Ocultar durante a pesquisa
 experimental = Experimental
 focused-menu = Menu focado
 focused-menu-description = Permite escrever no menu assim que este abre, também quando aberto com o atalho de teclado. O menu abre então num canto do ecrã em vez de junto ao botão, e sem desfoque. É experimental e pode causar problemas.
-keyboard-shortcut-needs-focused-menu = Ative o menu focado em Experimental para abrir o menu com um atalho de teclado.
